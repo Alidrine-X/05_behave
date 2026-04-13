@@ -1,4 +1,4 @@
-
+@subscription
 Feature: Hantera prenumerationer
 
     Scenario: En ny användare ska registreras på gratisnivån
